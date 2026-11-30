@@ -38,12 +38,7 @@ This sample demonstrates how to create and configure a Syncfusion [Blazor Smith 
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `CreatingSmithChartSample` project directory.
-
-```bash
-cd CreatingSmithChartSample
-```
-
+3. Ensure you are in the repository root directory, where the `CreatingSmithChartSample.csproj` file is located.
 4. Restore project dependencies:
 
 ```bash
