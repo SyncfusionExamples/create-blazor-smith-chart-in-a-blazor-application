@@ -1,59 +1,64 @@
-# Blazor Smith Chart — Getting Started
-
-A sample demonstrating how to create and configure a [Blazor Smith Chart](https://www.syncfusion.com/blazor-components/blazor-smith-chart) in a Blazor Server application. Visualizes impedance of transmission lines in high-frequency circuit applications with legends, data labels, and tooltips.
+# Create and Configure a Syncfusion Blazor Smith Chart in a Blazor Server Application
 
 ## Overview
 
-The Smith Chart is a graphical aid for visualizing the impedance of a transmission line as a function of frequency. It's widely used in RF and microwave engineering to match impedances and analyze transmission line behavior.
+This sample demonstrates how to create and configure a Syncfusion [Blazor Smith Chart](https://www.syncfusion.com/blazor-components/blazor-smith-chart) Server application. The sample visualizes impedance transmission data using two Smith Chart series and demonstrates different data-binding techniques. One series binds directly to a collection of `SmithChartPoint` objects, while the second binds to a custom data source using resistance and reactance field mappings. The application also showcases chart customization features such as legends, markers, data labels, tooltips, and custom series colors that help users analyze transmission line impedance data more effectively.
 
-This sample demonstrates:
-- Creating and configuring a Smith Chart component
-- Adding multiple data series with distinct styling
-- Enabling interactive legends, data labels, and tooltips
-- Using both inline point data and data source binding
+## Key Features
 
-## Features
-
-- Two configurable transmission series with custom colors
-- Interactive markers and data labels
-- Tooltip support for enhanced data exploration
-- Legend display for series identification
-- Responsive Blazor Server application structure
+- Renders a Smith Chart using the `SfSmithChart` component.
+- Configures a chart title using the `SmithChartTitle` component with `Text="Impedance Transmission"`.
+- Displays chart legends through `SmithChartLegendSettings` with `Visible="true"`.
+- Uses `SmithChartSeriesCollection` to host multiple chart series.
+- Binds the first series directly using the `Points` property and a collection of `SmithChartPoint` objects.
+- Binds the second series through the `DataSource` property using a custom `ChartData` model.
+- Applies custom series colors using the `Fill` property.
+- Displays point markers using `SmithChartSeriesMarker` with `Visible="true"`.
+- Shows data labels using `SmithChartSeriesDatalabel` with `Visible="true"`.
+- Enables interactive tooltips using `SmithChartSeriesTooltip` with `Visible="true"`.
+- Demonstrates plotting impedance transmission data using resistance and reactance values.
+- Shows both built in and custom data-binding approaches within the same Smith Chart.
 
 ## Prerequisites
 
-* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
+- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
 
-## Getting Started
+## How to Run the Project
 
-### Clone the repository
+**Visual Studio 2022**
+
+1. Clone or download this repository.
+2. Open the `CreatingSmithChartSample.sln` solution file.
+3. Restore NuGet packages.
+4. Build the solution.
+5. Run the application using **Ctrl+F5**.
+
+**Visual Studio Code**
+
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Ensure you are in the repository root directory, where the `CreatingSmithChartSample.csproj` file is located.
+4. Restore project dependencies:
 
 ```bash
-git clone https://github.com/SyncfusionExamples/create-blazor-smith-chart-in-a-blazor-application.git
-cd CreatingSmithChartSample
+dotnet restore
 ```
 
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+5. Run the application:
 
 ```bash
-# Restore dependencies
-dotnet restore
-
-# Run the project
 dotnet run
 ```
 
-## References
+6. Open the URL displayed in the terminal after the application starts.
 
-**Documentation**: https://blazor.syncfusion.com/documentation/smith-chart/getting-started-webapp
+## Support and Feedback
 
-**Online examples**: https://blazor.syncfusion.com/demos/smith-chart/default-functionalities?theme=fluent2
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- For implementation details, see the [relevant official Syncfusion documentation](https://help.syncfusion.com/chart-sdk/blazor/smith-chart/getting-started-webapp).
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
