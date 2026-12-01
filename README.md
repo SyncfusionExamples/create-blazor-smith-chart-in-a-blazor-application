@@ -4,7 +4,7 @@
 
 This sample demonstrates how to create and configure a Syncfusion [Blazor Smith Chart](https://www.syncfusion.com/blazor-components/blazor-smith-chart) Server application. The sample visualizes impedance transmission data using two Smith Chart series and demonstrates different data-binding techniques. One series binds directly to a collection of `SmithChartPoint` objects, while the second binds to a custom data source using resistance and reactance field mappings. The application also showcases chart customization features such as legends, markers, data labels, tooltips, and custom series colors that help users analyze transmission line impedance data more effectively.
 
-## Key Features
+## Features
 
 - Renders a Smith Chart using the `SfSmithChart` component.
 - Configures a chart title using the `SmithChartTitle` component with `Text="Impedance Transmission"`.
@@ -21,39 +21,39 @@ This sample demonstrates how to create and configure a Syncfusion [Blazor Smith 
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the `CreatingSmithChartSample.sln` solution file.
-3. Restore NuGet packages.
-4. Build the solution.
-5. Run the application using **Ctrl+F5**.
+* Checkout this project to a location in your disk.
+* Open the project (`CreatingSmithChartSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Ensure you are in the repository root directory, where the `CreatingSmithChartSample.csproj` file is located.
-4. Restore project dependencies:
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CreatingSmithChartSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-5. Run the application:
+* Run the application:
 
 ```bash
 dotnet run
 ```
 
-6. Open the URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.

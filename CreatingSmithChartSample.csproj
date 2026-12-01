@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Syncfusion.Blazor.SmithChart">
-      <Version>33.2.12</Version>
+      <Version>35.2.15</Version>
     </PackageReference>
   </ItemGroup>
 
